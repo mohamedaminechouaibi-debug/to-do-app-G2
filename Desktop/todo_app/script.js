@@ -14,3 +14,13 @@ if (text !== "") {
 }
 const button = document.getElementById("addTaskButton");
 button.addEventListener("click", ajouterTache )
+
+function activeSuppressionTache() {
+    const liste = document.getElementById("taskListe");
+    liste.addEventListener("click", function(event) {
+        const element = event.target;
+        if (element.tagName === "LI") {
+            liste.removeChild(element);
+        }
+    });
+}
