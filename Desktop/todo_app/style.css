@@ -1,0 +1,18 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+h1{
+    color: #333;
+}
+#taskInput{
+    padding: 10px;
+    margin-left: 5px;
+}
+#addTaskButton{
+    padding: 5px 10px;
+    margin-left: 5px;;
+}
+#taskListe li{
+    margin-top: 5px 0;
+}
